@@ -1,0 +1,42 @@
+.main-layout{
+  display: grid;
+
+  grid-template-columns:
+  minmax(180px, 1fr)
+  minmax(0,2.5fr)
+  minmax(250px,1fr);
+
+  grid-template-areas:
+    "navbar navbar navbar"
+    "sidebar content profile";
+
+  gap:20px;
+  padding:20px;
+  max-width:1600px;
+  margin:0 auto;
+  align-items: start;
+}
+
+/*Grid Areas*/
+
+.top_nav_bar{
+  grid-area: navbar;
+}
+.table_of_contents{
+  grid-area: sidebar;
+}
+.content_actual{
+  grid-area: content;
+}
+.profile_card,.profile{
+  grid-area: profile;
+}
+
+/*Galleria de imahe*/
+
+.gallery-image {
+    max-width: 250px;
+    height: auto;
+    margin: 10px;
+    border-radius: 8px;
+}
