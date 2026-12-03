@@ -47,10 +47,15 @@ body {
 
 /*CONTENT ACTUAL*/
 .content_actual {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+  background-color: rgba(0, 0, 0, 0.8);
+  padding: 20px;
+  border-radius: 16px; /* Single smooth outer corner radius for the whole block */
+  overflow: hidden;
+  color: #F1F5F9;
 }
 
 .wrapper {
@@ -59,9 +64,9 @@ body {
 }
 
 .content_actual section {
-    background-color: rgba(0, 0, 0, 0.8);
-    padding: 20px;
-    color: #F1F5F9;
+  background-color: transparent;
+  padding: 0;
+  border-radius: 0;
 }
 
 /*Headings settings*/
@@ -105,4 +110,202 @@ h1, h2, h3 {
   width: 100%;
   z-index: 1000;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+}
+
+/*Table of Contents style*/
+.table_of_contents .list-group-item {
+  background-color: rgba(20, 20, 25, 0.85);
+  border-color: rgba(255, 255, 255, 0.15);
+  color: #f1f5f9;
+}
+
+.table_of_contents .list-group-item a {
+  color: #93c5fd; 
+  text-decoration: none;
+  display: block;
+}
+
+.table_of_contents .list-group-item:hover {
+  background-color: rgba(45, 45, 58, 0.95);
+}
+
+.table_of_contents .list-group-item:hover a {
+  color: #ffffff;
+}
+
+/*Image Gallery functionality*/
+.scrapbook-img {
+  display: block;
+  height: 220px;
+  object-fit: cover;
+  transition: filter 0.25s ease;
+}
+
+.clickable-img {
+  cursor: pointer;
+}
+
+.clickable-img:hover {
+  filter: brightness(75%);
+}
+
+/* Pop-up Modal */
+.photo-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background-color: rgba(15, 23, 42, 0.72);
+  z-index: 2000;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.photo-modal.is-open {
+  display: flex;
+}
+
+.photo-modal-box {
+  background-color: #ffffff;
+  color: #1e293b;
+  border-radius: 16px;
+  width: min(92vw, 760px);
+  max-height: 90vh;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+  display: flex;
+  flex-direction: column;
+}
+
+.photo-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 20px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.photo-modal-title {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.photo-modal-close {
+  background: transparent;
+  border: none;
+  color: #64748b;
+  font-size: 28px;
+  line-height: 1;
+  padding: 2px 8px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.photo-modal-close:hover {
+  background-color: #f1f5f9;
+  color: #0f172a;
+}
+
+.photo-modal-body {
+  padding: 18px 20px 22px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: auto;
+}
+
+.photo-modal-img {
+  display: block;
+  max-width: 100%;
+  max-height: 70vh;
+  border-radius: 12px;
+  object-fit: contain;
+}
+
+/* Dark gallery card & caption */
+.gallery-card,
+#Picture_Gallery .rounded-4 {
+  background-color: rgba(18, 20, 26, 0.9);
+  border-color: rgba(255, 255, 255, 0.14) !important;
+}
+
+#Picture_Gallery .bg-white {
+  background-color: rgba(24, 27, 35, 0.95) !important;
+}
+
+#Picture_Gallery .text-dark,
+.gallery-caption {
+  color: #f1f5f9 !important;
+}
+
+/* Darken image on hover*/
+.gallery-image,
+.clickable-img,
+.scrapbook-img {
+  filter: brightness(90%);
+  transition: filter 0.25s ease, transform 0.25s ease;
+}
+
+.gallery-image:hover,
+.clickable-img:hover,
+.gallery-card:hover .gallery-image,
+.gallery-card:hover .clickable-img {
+  filter: brightness(60%);
+}
+/* Backdrop */
+.image-lightbox,
+.photo-modal {
+  background-color: rgba(0, 0, 0, 0.82);
+  z-index: 3000;
+}
+
+/* Custom modal box */
+.lightbox-dialog,
+.photo-modal-box {
+  background-color: #14171f;
+  color: #f1f5f9;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.lightbox-header,
+.photo-modal-header {
+  border-bottom-color: rgba(255, 255, 255, 0.12);
+}
+
+.lightbox-title,
+.photo-modal-title {
+  color: #f8fafc;
+}
+
+.lightbox-close,
+.photo-modal-close {
+  color: #cbd5e1;
+}
+
+.lightbox-close:hover,
+.photo-modal-close:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+}
+
+/* Bootstrap 5 modal (if using .modal) */
+.modal {
+  z-index: 3000;
+}
+
+.modal-content {
+  background-color: #14171f;
+  color: #f1f5f9;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.modal-header {
+  border-bottom-color: rgba(255, 255, 255, 0.12);
+}
+
+.modal-header .btn-close {
+  filter: invert(1) grayscale(100%) brightness(200%);
 }
