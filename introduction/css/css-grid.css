@@ -19,7 +19,7 @@
 
 /*Grid Areas*/
 
-.top_nav_bar{
+.navbar{
   grid-area: navbar;
 }
 .table_of_contents{

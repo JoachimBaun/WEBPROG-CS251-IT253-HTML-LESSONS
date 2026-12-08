@@ -1,5 +1,5 @@
 function followingNavBar(){
-    const navBar=document.querySelector('.top_nav_bar');
+    const navBar=document.querySelector('.navbar');
     if (!navBar) return;
 
     const navOffsetTop = navBar.offsetTop;
@@ -62,3 +62,12 @@ function initScrapbookModal() {
 }
 
 document.addEventListener("DOMContentLoaded", initScrapbookModal);
+
+function hidingNavbar(){
+  const navbarToggle=document.querySelector('.navbar-toggle');
+  const navbarMenu  =document.querySelector('.navbar-menu');
+  navbarToggle.addEventListener('click',()=>{
+  navbarToggle.classList.toggle('is-active');
+  navbarMenu.classList.toggle('is-active');});
+}
+document.addEventListener("DOMContentLoaded", hidingNavbar);

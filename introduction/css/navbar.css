@@ -1,0 +1,41 @@
+.navbar-container .navbar-menu{
+  display:none;
+  flex-direction:column;
+  align-items: flex-start;
+  gap: 1.7rem !important;
+  position:fixed;
+  height:100vh;
+  width:250px;
+  top:0;
+  right:0;
+  padding:5rem 1.5rem;
+  box-shadow: 0 10px 10px rgba(0,0,0,.5);
+  backdrop-filter:blur(10px);
+  z-index:998;
+}
+.navbar-container .navbar-menu.is-active{
+  display:flex;
+}
+.navbar-toggle{
+    display:block;
+    z-index:999;
+    background:transparent;
+    z-index:999;
+}
+.bar{
+  display:block;
+  width:25px;
+  height:3px;
+  margin:5px auto;
+  background-color:white;
+  transition: all 0.3 ease-in-out;
+}
+.navbar-toggle.is-active .bar:nth-child(2){
+  opacity:0;
+}
+.navbar-container .navbar-toggle.is-active .bar:nth-child(1){
+  transform:translateY(8px) rotate(45deg);
+}
+.navbar-container .navbar-toggle.is-active .bar:nth-child(3){
+  transform:translateY(-8px) rotate(-45deg);
+}
