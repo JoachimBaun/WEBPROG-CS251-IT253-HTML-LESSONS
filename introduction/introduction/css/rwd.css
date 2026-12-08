@@ -1,0 +1,30 @@
+/*Layout for mobile. Responsive actually.*/
+@media (max-width: 992px) {
+  .main-layout {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "navbar"
+      "content"
+      "sidebar"
+      "profile";
+  }
+}
+/*Layout for phones.*/
+@media (max-width: 576px) {
+  .main-layout {
+    padding: 10px;
+    gap: 12px;
+  }
+
+  .top_nav_bar div {
+    margin: 4px;
+    padding: 8px 12px;
+    font-size: 16px;
+  }
+}
+/*Gallery grid for mobile devices*/
+@media (max-width: 576px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+}
