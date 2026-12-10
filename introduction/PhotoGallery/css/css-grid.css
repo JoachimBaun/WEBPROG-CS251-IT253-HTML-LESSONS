@@ -1,0 +1,41 @@
+.main-layout{
+  display: grid;
+
+  grid-template-columns:
+  minmax(180px, 1fr)
+  minmax(0,2.5fr)
+  minmax(250px,1fr);
+
+  grid-template-areas:
+    "navbar navbar navbar"
+    "contentactual contentactual contentactual";
+  gap:20px;
+  padding:20px;
+  max-width:1600px;
+  margin:0 auto;
+  align-items: start;
+}
+
+/*Grid Areas*/
+
+.navbar{
+  grid-area: navbar;
+}
+.content_actual{
+  grid-area:contentactual;
+}
+
+/*New Photo Gallery stuff*/
+.row{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(  100px,1fr));
+}
+.column{
+  grid-column: span 3;
+  width: auto;
+  height: 100%;
+  overflow:hidden;
+  display:flex;
+  flex-direction: column;
+  gap:1.2rem;
+}
