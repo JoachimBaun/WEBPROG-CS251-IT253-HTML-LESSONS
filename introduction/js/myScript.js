@@ -26,12 +26,15 @@ function initScrapbookModal() {
 
   if (!modal || !modalTitle || !modalImg || !closeBtn) return;
 
+  const PLACEHOLDER_IMG = "../images/ph.jpg";
+
   function closeModal() {
     modal.classList.remove("is-open");
     modal.setAttribute("aria-hidden", "true");
-    modalImg.src = "";
+    modalImg.src = PLACEHOLDER_IMG;
     modalTitle.textContent = "";
   }
+
 
   images.forEach((img) => {
     img.addEventListener("click", () => {
