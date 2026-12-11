@@ -328,3 +328,47 @@ h1, h2, h3 {
 .modal-header .btn-close {
   filter: invert(1) grayscale(100%) brightness(200%);
 }
+.wrapper{
+  width:100%;
+  height: 100vh;
+  display:flex;
+  justify-content: center;
+  align-items: center;
+}
+.imageBruh{
+  width:500px;
+  position:relative;
+}
+img{
+  width:100%;
+  display:block;
+  margin:auto;
+}
+.imageCaption{
+  width:100%;
+  height:100%;
+  top:0;
+  left:0;
+  position:absolute;
+  background:rgba(0,0,0,0.7);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  opacity:0;
+  transition:0.5s;
+}
+.imageCaption:hover{
+  opacity:1;
+}
+.imageCaption h1{
+  font-size:55px;
+  color:#fff;
+  margin-bottom:15px;
+}
+.content p{
+  font-size: 19px;
+  color:#fff;
+}
+.content:hover > *{
+  transform:translateY(0px);
+}
