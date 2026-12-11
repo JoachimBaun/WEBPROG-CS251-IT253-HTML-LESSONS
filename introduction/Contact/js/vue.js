@@ -9,4 +9,4 @@ const contactInfo = Vue.createApp({
     }
 })
 
-contactInfo.mount("#contact_info")
+contactInfo.mount(".contact_info")

@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta name="viewport" content="width=device-width, initial-scale=1.0" charset="UTF-8">
+<meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">  
   <title>My Web Page</title>
  
   <!--Bootstrap-->
@@ -47,23 +48,24 @@
 <!--MAIN CONTENT!!!-->
 <div class="content_actual">
   <main>
-    <section id="contact_info">
-    <h3>Contact Information</h3>
+    <section class="contact_info">
+    <h1>Contact Information</h1>
     <ul>
-      <li id="contact_info">    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+      <li class="contact_info">    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
         {{ followLinkedin }}
     </a></li>
-      <li id="contact_info">Student Email: {{ studentEmail }}</li>
-      <li id="contact_info"><a href="https://www.facebook.com/joachim.gavin.baun" target="_blank" rel="noopener noreferrer">
+      <li class="contact_info">Student Email: {{ studentEmail }}</li>
+      <li class="contact_info"><a href="https://www.facebook.com/joachim.gavin.baun" target="_blank" rel="noopener noreferrer">
         {{ followFacebook }}
       </a></li>
-      <li id="contact_info"><a href="https://www.instagram.com/somerandomboionline/" target="_blank" rel="noopener noreferrer">
+      <li class="contact_info"><a href="https://www.instagram.com/somerandomboionline/" target="_blank" rel="noopener noreferrer">
         {{ followInstagram }}
       </a></li>
     </ul>
     </section>
 
   </main>
+</div>
 </div>
 <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
 <script src="js/vue.js"></script>
