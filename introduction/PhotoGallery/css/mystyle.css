@@ -328,16 +328,19 @@ h1, h2, h3 {
 .modal-header .btn-close {
   filter: invert(1) grayscale(100%) brightness(200%);
 }
-.wrapper{
-  width:100%;
-  height: 100vh;
-  display:flex;
-  justify-content: center;
-  align-items: center;
+.wrapper {
+  width: 100%;
+  height: auto;
+  padding: 0;
+  background-color: transparent;
+  display: block;
 }
-.imageBruh{
-  width:500px;
-  position:relative;
+.imageBruh {
+  width: 100%;
+  max-width: 100%;
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
 }
 img{
   width:100%;
@@ -356,6 +359,11 @@ img{
   align-items:center;
   opacity:0;
   transition:0.5s;
+  font-size: clamp(1rem, 1.8vw, 1.6rem);
+  color: #fff;
+  margin-bottom: 0;
+  padding: 0 10px;
+  text-align: center;
 }
 .imageCaption:hover{
   opacity:1;
