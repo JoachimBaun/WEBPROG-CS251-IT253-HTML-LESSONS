@@ -1,0 +1,19 @@
+const photos = Vue.createApp({
+    data(){
+        return{
+            butterSrc:"images/Butter.jpg",
+            grandStationSrc:'images/GrandStation.jpg',
+            empStateView2Src:"images/EmpireStateBuildingView2.jpg",
+            potterNewYorkSrc:"images/PotterNewYork.jpg",
+            cookieSrc:"images/Cookie.jpg",
+            empStateView1Src:"images/EmpireStateBuildingView1.jpg",
+            universalSingaporeSrc:"images/Universal_Singapore.jpg",
+            empStateBuildingSrc:"images/EmpireStateBuilding.jpg",
+            mochaSrc:"images/Mocha.jpg",
+            bidenWelcomeCenterSrc:"images/BidenWelcomeCenter.jpg",
+            abrahamLincolnSrc:"images/AbrahamLincolnStatue.jpg",
+            ww2PacificMemorialSrc:"images/Ww2PacificMemorial.jpg"
+        }
+    }
+})
+photos.mount(".galleryImages")

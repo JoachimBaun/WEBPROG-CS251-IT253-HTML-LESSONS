@@ -47,39 +47,39 @@
 <!--MAIN CONTENT!!!-->
 <div class="content_actual">
     <!--Picture Gallery-->
-  <div class="container-fluid">
+  <div class="container-fluid galleryImages">
     <div class="heading pt-4">
       <h1 class="text-center text-white pt-4"> Photo Gallery </h1>
     </div>
     <div class="row py-5 px-lg-5 px-sm-0">
       <div class="column">
         <div class="wrapper">
-            <div class="imageBruh">
-              <img src="images/Butter.jpg" alt="Butter">
+            <div class="imageBruh" id="butterCard">
+              <img :src="butterSrc" alt="Butter">
               <div class="imageCaption">
                 <h1>Butter</h1>
               </div>
             </div>
         </div>
         <div class="wrapper">
-          <div class="imageBruh">
-              <img src="images/GrandStation.jpg" alt="Cookie">
+          <div class="imageBruh" id="grandStationCard">
+              <img :src="grandStationSrc" alt="Grand Station">
               <div class="imageCaption">
                 <h1>Grand Station</h1>
               </div>
             </div>
         </div>
         <div class="wrapper">
-          <div class="imageBruh">
-              <img src="images/EmpireStateBuildingView2.jpg" alt="Cookie">
+          <div class="imageBruh" id="empStateView2Card">
+              <img :src="empStateView2Src" alt="Empire State Building View 2">
               <div class="imageCaption">
                 <h1>Empire State Building View 2</h1>
               </div>
             </div>
         </div>
         <div class="wrapper">
-          <div class="imageBruh">
-              <img src="images/PotterNewYork.jpg" alt="Cookie">
+          <div class="imageBruh" id="potterNewYorkCard">
+              <img :src="potterNewYorkSrc" alt="Harry Potter New York">
               <div class="imageCaption">
                 <h1>Harry Potter Station</h1>
               </div>
@@ -89,7 +89,7 @@
       <div class="column">
         <div class="wrapper">
           <div class="imageBruh">
-              <img src="images/Cookie.jpg" alt="Cookie">
+              <img :src="cookieSrc" alt="Cookie">
               <div class="imageCaption">
                 <h1>Cookie</h1>
               </div>
@@ -97,7 +97,7 @@
         </div>
         <div class="wrapper">
           <div class="imageBruh">
-              <img src="images/EmpireStateBuildingView1.jpg" alt="Cookie">
+              <img :src="empStateView1Src" alt="Empire State Building View 2">
               <div class="imageCaption">
                 <h1>Empire State Building View #1</h1>
               </div>
@@ -105,7 +105,7 @@
         </div>
         <div class="wrapper">
           <div class="imageBruh">
-              <img src="images/Universal_Singapore.jpg" alt="Cookie">
+              <img :src="universalSingaporeSrc" alt="Cookie">
               <div class="imageCaption">
                 <h1>Universal Studios Singapore</h1>
               </div>
@@ -113,7 +113,7 @@
         </div>
         <div class="wrapper">
           <div class="imageBruh">
-              <img src="images/EmpireStateBuilding.jpg" alt="Cookie">
+              <img :src="empStateBuildingSrc" alt="Cookie">
               <div class="imageCaption">
                 <h1>Empire State Building</h1>
               </div>
@@ -123,7 +123,7 @@
       <div class="column">
         <div class="wrapper">
           <div class="imageBruh">
-              <img src="images/Mocha.jpg" alt="Mocha">
+              <img :src="mochaSrc" alt="Mocha">
               <div class="imageCaption">
                 <h1>Mocha</h1>
               </div>
@@ -131,7 +131,7 @@
         </div>
         <div class="wrapper">
           <div class="imageBruh">
-              <img src="images/BidenWelcomeCenter.jpg" alt="Cookie">
+              <img :src="bidenWelcomeCenterSrc" alt="Cookie">
               <div class="imageCaption">
                 <h1>Biden Welcome Center</h1>
               </div>
@@ -139,7 +139,7 @@
         </div>
         <div class="wrapper">
           <div class="imageBruh">
-              <img src="images/AbrahamLincolnStatue.jpg" alt="Cookie">
+              <img :src="abrahamLincolnSrc" alt="Cookie">
               <div class="imageCaption">
                 <h1>Abraham Memorial</h1>
               </div>
@@ -147,7 +147,7 @@
         </div>
         <div class="wrapper">
           <div class="imageBruh">
-              <img src="images/Ww2PacificMemorial.jpg" alt="Cookie">
+              <img :src="ww2PacificMemorialSrc" alt="Cookie">
               <div class="imageCaption">
                 <h1>World War 2 Pacific Memorial.</h1>
               </div>
@@ -161,7 +161,8 @@
   <!--Picture Gallery-->
 
   <!-- Pop-Up Modal -->
-
+<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+<script src="js/vue.js"></script>
 <script src="js/myScript.js"></script>
 </body>
 </html>
